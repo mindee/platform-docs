@@ -85,7 +85,7 @@
   * [Search](integrations/client-libraries-sdk/search.md)
   * [RAG Documents](integrations/client-libraries-sdk/rag-documents.md)
 * [AI Coding Assistants](integrations/ai-coding-assistants.md)
-* [Manage API Keys](integrations/api-keys.md)
+* [Create & Manage API Keys](integrations/api-keys.md)
 * [Technical Best Practices](integrations/technical-guidelines.md)
 * [Technical Limitations](integrations/technical-limitations.md)
 * [Response Times](integrations/response-times.md)

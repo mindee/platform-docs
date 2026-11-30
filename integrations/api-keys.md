@@ -3,7 +3,7 @@ description: Managing and using Mindee API keys.
 icon: key
 ---
 
-# Manage API Keys
+# Create & Manage API Keys
 
 ## Overview
 
@@ -77,9 +77,11 @@ To delete a key on the Mindee Platform:
 
 When creating an API key, **make sure to copy the key and store it somewhere safe**.
 
-You can then to use it when making API calls.
+You can then to use it when making API calls using:
 
-For more information, consult: [#initialize-the-mindee-client](client-libraries-sdk/configure-the-client.md#initialize-the-mindee-client "mention").
+* [Mindee SDKs](client-libraries-sdk/configure-the-client.md)
+* [No-code platforms](../extraction-models/no-code-integration/)
+* [Manual integrations](api-reference/)
 
 ## Best practices for API keys
 
