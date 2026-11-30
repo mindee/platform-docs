@@ -72,7 +72,7 @@ Documents uploaded should target specific errors in a minority of processed docu
 
 Flooding the system with many similar documents will be counter-productive. Ambiguous data will result in conflicting and confusing matches in the database, leading to worse overall results.
 
-If there is a systematic error on multiple document types, experiment with changes in the [Data Schema](../data-schema-best-practices.md) before adding any documents to the RAG database.
+If there is a systematic error on multiple document types, experiment with changes in the [Data Schema](../data-schema-best-practices.md) before adding documents to the RAG database.
 
 ## Activate RAG
 
@@ -139,6 +139,8 @@ We only use RAG data internally with your explicit knowledge and prior consent. 
 
 <summary><strong>Is there a maximum number of documents I can add?</strong></summary>
 
-There is no hard limit in the RAG system, however as [noted in this page](improving-accuracy.md#get-the-most-out-of-rag), it is counter-productive to upload too many documents to the RAG database.
+There is no hard limit in the RAG system.
+
+However, [as detailed here](improving-accuracy.md#get-the-most-out-of-rag), it is counter-productive to upload too many documents to the RAG database.
 
 </details>
