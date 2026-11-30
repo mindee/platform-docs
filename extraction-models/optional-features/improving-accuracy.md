@@ -64,6 +64,16 @@ For documents that do not match the annotated document, the behavior remain the 
 
 To see which documents are being used, in the database the columns "Matched" and "Last Matched" indicate how many times the document was used and the last time it was used, respectively.
 
+## Get the Most Out of RAG
+
+The Mindee RAG system is designed for handling outlying documents. It is meant for refining results, not as a training dataset.
+
+Documents uploaded should target specific errors in a minority of processed document types or templates.
+
+Flooding the system with many similar documents will be counter-productive. Ambiguous data will result in conflicting and confusing matches in the database, leading to worse overall results.
+
+If there is a systematic error on multiple document types, experiment with changes in the [Data Schema](../data-schema-best-practices.md) before adding any documents to the RAG database.
+
 ## Activate RAG
 
 {% include "../../.gitbook/includes/feature-need-good-data-schema.md" %}
@@ -122,5 +132,13 @@ All storage and retrieval of RAG data is done on Mindee's dedicated servers.
 No, all documents are the property of their organization and are not used for training Mindee models.
 
 We only use RAG data internally with your explicit knowledge and prior consent. This is limited to using your documents to help resolve a ticket you opened with our support team.
+
+</details>
+
+<details>
+
+<summary><strong>Is there a maximum number of documents I can add?</strong></summary>
+
+There is no hard limit in the RAG system, however as [noted in this page](improving-accuracy.md#get-the-most-out-of-rag), it is counter-productive to upload too many documents to the RAG database.
 
 </details>
