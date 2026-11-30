@@ -1,9 +1,9 @@
 ---
-description: Optional model features to enhance document processing.
+description: Optional extraction features to enhance document processing.
 icon: lightbulb-gear
 ---
 
-# Optional Features
+# Extraction Features
 
 ## Overview
 
