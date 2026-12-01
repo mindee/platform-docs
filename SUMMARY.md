@@ -26,7 +26,7 @@
   * [Continuous Learning (RAG)](extraction-models/optional-features/improving-accuracy.md)
   * [Confidence Score & Accuracy Boost](extraction-models/optional-features/automation-confidence-score.md)
   * [Polygons (Bounding Boxes)](extraction-models/optional-features/polygons-bounding-boxes.md)
-  * [Agentic Postprocessing](extraction-models/optional-features/agentic-postprocessing.md)
+  * [Agentic Postprocessing](extraction-models/optional-features/post-processing.md)
   * [Raw Text (Full OCR)](extraction-models/optional-features/raw-text-full-ocr.md)
 * [SDK Integration](extraction-models/sdk-integration/README.md)
   * [Extraction Quick Start](extraction-models/sdk-integration/quick-start.md)
