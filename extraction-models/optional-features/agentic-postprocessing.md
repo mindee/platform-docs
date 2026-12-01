@@ -50,7 +50,36 @@ Next, write your instructions in the provided text box:
 
 Finally, click on the "Generate" button.
 
-The system will now transform your instructions into code. This can take up to a minute, depending on the complexity of your instructions.
+The system will now transform your instructions into code.
+
+At this point, the postprocessing will have a "Generating" tag. Generation can take up to a minute, depending on the complexity of your instructions.
+
+### Activating the Postprocessing
+
+After the generation completes, the postprocessing will have a "Waiting for activation" tag.
+
+Open the postprocessing by clicking on it. You'll want to look over a few things before activating it.
+
+You can change the field's name as it will appear in the response.
+
+Check that the text description and the diagram match your instructions. If they don't, you can change the instructions and click on the "Regenerate" button.
+
+If you have some documents in your [Live Test](../../models/live-test.md) history, you can use them to test that the prostprocessing is working as expected. Select a file from the dropdown list and click on the "Run preview" button.
+
+If everything is OK, click the "Activate" button to enable the postprocessing. It will now run every time a file is sent.
+
+### Generation Failure
+
+In some cases, the system is not able to create the code, and the postprocessing with have a "Generation failed" tag.
+
+When this happens, opening the postprocessing will contain a detailed explanation of what went wrong.
+
+Some common failure reasons:
+
+* Fields specified in the instructions are not found in the model's [Data Schema](../data-schema.md).\
+  To fix, use the field's name (not title) in quotes, i.e. `'total_amount'`.
+* The system could not understand the instructions.
+* An invalid operation is requested.
 
 ## Frequently Asked Questions
 
