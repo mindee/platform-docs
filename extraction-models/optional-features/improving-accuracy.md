@@ -35,7 +35,7 @@ Essentially, the RAG system leverages a vector database of source documents and 
 
 To use RAG on a given Extraction Model, you'll need to first set up the RAG database which will contain your documents and annotation data. You only need a single document to get started.
 
-Access the database by clicking on the "Continuous Learning (RAG)" link in the model's configuration section.\
+Access the database by clicking on the "Continuous Learning (RAG)" link in the model's main page.\
 \
 From there, click the "Add a document" button to upload files to the RAG database. Only add files that have problematic responses which could not be resolved by [improving the Data Schema](../data-schema-best-practices.md).
 

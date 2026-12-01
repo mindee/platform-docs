@@ -9,8 +9,7 @@ icon: draw-square
 
 ## Overview
 
-The **polygons** option, also commonly referred to as **bounding boxes**, is a feature you can enable in your Models.\
-It indicates the precise polygonal area on the document where the value for each extracted field was detected.
+The **polygons** option, also commonly referred to as **bounding boxes**, is a feature you can enable in your Models. When active, each extracted field will be enriched with the polygonal area on the document where the value was detected.
 
 * These polygons define the **exact location on the document** containing the extracted data.
 * They enable visual verification by highlighting where the model found each value on the document.
