@@ -13,7 +13,7 @@ icon: brain-circuit
 
 Agentic Postprocessing enables you to create additional fields in your response. The value of these fields is computed based on instructions you provide.
 
-Using the instructions you provide, we generate computer code that will be run after the extraction step is finished. Since the code is generated only once, the output stays deterministic across all runs.
+Using these instructions, we generate computer code that will run after the extraction step is completed. Since the code is generated only once, the output stays deterministic across all runs.
 
 Non-exhaustive list of building blocks available:
 
@@ -60,9 +60,13 @@ After the generation completes, the postprocessing will have a "Waiting for acti
 
 Open the postprocessing by clicking on it. You'll want to look over a few things before activating it.
 
-You can change the field's name as it will appear in the response.
+You can directly change the field's name as it will appear in the response. Names must be in 'snake\_case'.
 
-Check that the text description and the diagram match your instructions. If they don't, you can change the instructions and click on the "Regenerate" button.
+Like regular fields, the computed field has a type.
+
+Check that the type, text description, and diagram match your instructions.
+
+If they don't, you can change the instructions and click on the "Regenerate" button.
 
 If you have some documents in your [Live Test](../../models/live-test.md) history, you can use them to test that the prostprocessing is working as expected. Select a file from the dropdown list and click on the "Run preview" button.
 
