@@ -1,11 +1,9 @@
 ---
-description: >-
-  Help for manually integrating Mindee: API reference, test client, and cURL
-  samples.
-icon: turtle
+description: API reference including a test client and cURL samples.
+icon: rectangle-api
 ---
 
-# Manual Integration
+# API Reference
 
 {% include "../../.gitbook/includes/manual-integration-warning.md" %}
 
