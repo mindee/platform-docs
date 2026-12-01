@@ -36,7 +36,7 @@ Some examples include:
 * Flag receipts over a certain amount
 * Join the first and last names together in a specific order
 * Limit suppliers to a list of postal codes
-* etc etc
+* ...
 
 ## Add Postprocessing
 
@@ -74,7 +74,7 @@ When everything is OK, click the "Activate" button to enable the postprocessing.
 
 ### Generation Failure
 
-In some cases, the system is not able to create the code, and the postprocessing with have a "Generation failed" tag.
+In some cases, the system is not able to create the code, and the postprocessing will have a "Generation failed" tag.
 
 When this happens, opening the postprocessing will contain a detailed explanation of what went wrong.
 
