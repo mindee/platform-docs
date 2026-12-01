@@ -54,7 +54,7 @@ The system will now transform your instructions into code.
 
 At this point, the postprocessing will have a "Generating" tag. Generation can take up to a minute, depending on the complexity of your instructions.
 
-### Activating the Postprocessing
+### Activate the Postprocessing
 
 After the generation completes, the postprocessing will have a "Waiting for activation" tag.
 
@@ -64,13 +64,13 @@ You can directly change the field's name as it will appear in the response. Name
 
 Like regular fields, the computed field has a type.
 
-Check that the type, text description, and diagram match your instructions.
+Check that the type, "Explanation" text, and "Decision diagram" are correct. These cannot be modified directly, they are generated from your instructions.
 
-If they don't, you can change the instructions and click on the "Regenerate" button.
+If you have some documents in your [Live Test](../../models/live-test.md) history, you can use them to test that the prostprocessing is working as expected. Select a file from the dropdown list and click on the "Run preview" button. The "Postprocessing" tab is shown by default, it will include the result even if the postprocessing is not yet active.
 
-If you have some documents in your [Live Test](../../models/live-test.md) history, you can use them to test that the prostprocessing is working as expected. Select a file from the dropdown list and click on the "Run preview" button.
+If you need to make changes, update the instructions and click on the "Regenerate" button. You can repeat this process any number of times.
 
-If everything is OK, click the "Activate" button to enable the postprocessing. It will now run every time a file is sent.
+When everything is OK, click the "Activate" button to enable the postprocessing. It will now run every time a file is sent.
 
 ### Generation Failure
 
@@ -78,12 +78,14 @@ In some cases, the system is not able to create the code, and the postprocessing
 
 When this happens, opening the postprocessing will contain a detailed explanation of what went wrong.
 
-Some common failure reasons:
+Some common failure reasons and how to correct them:
 
-* Fields specified in the instructions are not found in the model's [Data Schema](../data-schema.md).\
-  To fix, use the field's name (not title) in quotes, i.e. `'total_amount'`.
-* The system could not understand the instructions.
-* An invalid operation is requested.
+* Fields specified in the instructions are not found in the model's [Data Schema](../data-schema.md):\
+  Use the field [Name](../data-schema.md#fields-overview) (not Title) in quotes, i.e. `'total_amount'`.
+* The system could not understand the instructions:\
+  Try to ask the Mindee Agent for guidance.
+* An invalid operation is requested:\
+  For security and stability reasons, certain operations are not allowed. Open a [feature request](https://feedback.mindee.com/?b=682f69c9e2404756e7e68d1c) to tell us about your requirement.
 
 ## Frequently Asked Questions
 
