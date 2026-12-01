@@ -8,7 +8,7 @@ Configuration parameters specific to Extraction models.
 
 There are also [basic-model-configuration.md](../../integrations/client-libraries-sdk/basic-model-configuration.md "mention") which can be used with all models.
 
-## Optional Features Configuration
+## Extraction Features Configuration
 
 Enable or disable [optional-features](../optional-features/ "mention").
 

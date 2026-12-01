@@ -1,7 +1,7 @@
 ---
 description: >-
-  Define post-processing tasks in natural language and execute them
-  automatically.
+  Define tasks in natural language and run them automatically after extracting
+  data.
 hidden: true
 noIndex: true
 icon: brain-circuit
@@ -19,7 +19,7 @@ Non-exhaustive list of building blocks available:
 
 * compare fields to each other
 * perform mathematical operations
-* perform textual operations (join, split, find, change case, ...)
+* manipulate text (join, split, find, change case, ...)
 * use logic conditions (if, unless, when, ...)
 * compare fields to the current date
 

@@ -32,9 +32,7 @@ This is useful for developers for a variety of different scenarios, for example:
 * conditional activation of a feature based on your end-user's configuration
 * etc ...
 
-Anyone with access to the API (via an API Key) can enable or disable a feature when making an API call.
-
-Details on setting features in the API: [#optional-features-configuration](../../integrations/client-libraries-sdk/configure-the-client.md#optional-features-configuration "mention")
+Anyone with access to the API (via an API Key) can [enable or disable a feature](../sdk-integration/) when making an API call.
 
 ## Available Extraction Features
 
