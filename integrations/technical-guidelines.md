@@ -22,7 +22,7 @@ Details here: [#compress-files](client-libraries-sdk/load-and-adjust-a-file.md#c
 
 ### **Send Only What You Need**
 
-When processing multi-page PDFs, in some cases not all pages are required to be sent for your use case.
+When processing multipage PDFs, in some cases not all pages are required to be sent for your use case.
 
 For example, on some invoice templates the last page will be terms and conditions, this is typically very dense text that will slow down processing (and cost you money).
 
@@ -52,7 +52,7 @@ If possible, providing scanned images may provide better results compared to pho
 
 Mindee has many major users where photos are the main use case, receipts and ID documents notably.
 
-For simple documents the difference is usually negligible, if user errors like blurry or cut-off photos are excluded. However, if you are handling complex documents like bank statements or multi-page invoices, scans typically have fewer errors on average.
+For simple documents the difference is usually negligible, if user errors like blurry or cut-off photos are excluded. However, if you are handling complex documents like bank statements or multipage invoices, scans typically have fewer errors on average.
 
 ## Usage in Web Applications
 

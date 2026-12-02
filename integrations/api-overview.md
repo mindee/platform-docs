@@ -27,8 +27,6 @@ All file processing routes are asynchronous, no synchronous routes are provided.
 
 If using our SDK integrations polling is abstracted away for you, meaning you can use a single synchronous method within the SDK to receive processing results.
 
-These are are the fastest and easiest way to call our APIs, and allow our support teams to better help you.
-
 ### Client Libraries / SDKs
 
 For a quick introduction and copy-paste ready code, look in the [quick-start.md](../extraction-models/sdk-integration/quick-start.md "mention") section.

@@ -36,7 +36,7 @@ Properties of the Data Schema which impact response time:
 * Activating "Items can span pages" on lists.\
   Each page processed will need extra context, increasing the data to process.
 
-In particular, lists of nested objects with many corresponding matches in the source document. For example: a multi-page invoice with many products purchased, and each product having multiple fields returned in the response.
+In particular, lists of nested objects with many corresponding matches in the source document. For example: a multipage invoice with many products purchased, and each product having multiple fields returned in the response.
 
 ### Optimize the Data Schema
 
@@ -100,6 +100,6 @@ Multiple page documents with nested objects and small text:
 * Very long receipts with many items and small text (i.e. long list of groceries for the week)
 * Invoices with more than 10 pages, each page having many items
 * Monthly bank statements, especially when over 10 pages
-* Complex, multi-page government forms
+* Complex, multipage government forms
 
 Whenever possible, [remove any unnecessary pages](client-libraries-sdk/load-and-adjust-a-file.md#manipulate-pdf-pages) before uploading the document.

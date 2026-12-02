@@ -94,7 +94,7 @@ We highly recommend having different files (or even modules) for handling each A
 
 <details>
 
-<summary><strong>Can I send only a specific page of a multi-page PDF?</strong></summary>
+<summary><strong>Can I send only a specific page of a multipage PDF?</strong></summary>
 
 Yes. All libraries have support for cutting/extracting PDF pages.
 
@@ -130,7 +130,7 @@ Anything in a library that is not documented here, is **not** officially support
 
 <summary><strong>There is a bug with the SDK, what should I do?</strong></summary>
 
-If you are encountering a persistant issue, you should try first:
+If you are encountering a persistent issue, you should try first:
 
 1. Asking the Docs Assistant for help: <button type="button" class="button primary" data-action="ask" data-icon="gitbook-assistant">Ask a question...</button>
 2. Asking your local agent for help by using one of our [SKILL files](../ai-coding-assistants.md#skill-files)
