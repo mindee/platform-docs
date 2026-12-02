@@ -64,7 +64,11 @@ You can directly change the field's name as it will appear in the response. Name
 
 Like regular fields, the computed field has a type.
 
-Check that the type, "Explanation" text, and "Decision diagram" are correct. These cannot be modified directly, they are generated from your instructions.
+The "Explanation" text describes what the postprocessing does, in natural language.
+
+The "Decision diagram" also describes the postprocessing, using a standard flow chart diagram.
+
+Check that the type, "Explanation" text, and "Decision diagram" are correct. These are generated from your instructions and cannot be modified directly.
 
 If you have some documents in your [Live Test](../../models/live-test.md) history, you can use them to test that the prostprocessing is working as expected. Select a file from the dropdown list and click on the "Run preview" button. The "Postprocessing" tab is shown by default, it will include the result even if the postprocessing is not yet active.
 
