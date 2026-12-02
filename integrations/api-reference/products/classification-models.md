@@ -14,9 +14,9 @@ icon: tags
 {% endopenapi-operation %}
 
 {% openapi-operation spec="mindee-api" path="/v2/jobs/{job_id}" method="get" %}
-[OpenAPI mindee-api](https://api-v2.mindee.net/openapi.json)
+[OpenAPI Mindee-V2-API](https://api-v2.mindee.net/openapi.json)
 {% endopenapi-operation %}
 
 {% openapi-webhook spec="mindee-api" name="classification-utility-processed" method="post" %}
-[OpenAPI mindee-api](https://api-v2.mindee.net/openapi.json)
+[OpenAPI Mindee-V2-API](https://api-v2.mindee.net/openapi.json)
 {% endopenapi-webhook %}

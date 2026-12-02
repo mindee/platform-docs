@@ -28,12 +28,12 @@ layout:
 ## Models
 
 {% openapi-operation spec="mindee-api" path="/v2/search/models" method="get" %}
-[OpenAPI mindee-api](https://api-v2.mindee.net/openapi.json)
+[OpenAPI Mindee-V2-API](https://api-v2.mindee.net/openapi.json)
 {% endopenapi-operation %}
 
 ## RAG Documents
 
 {% openapi-operation spec="mindee-api" path="/v2/search/rag-documents" method="get" %}
-[OpenAPI mindee-api](https://api-v2.mindee.net/openapi.json)
+[OpenAPI Mindee-V2-API](https://api-v2.mindee.net/openapi.json)
 {% endopenapi-operation %}
 

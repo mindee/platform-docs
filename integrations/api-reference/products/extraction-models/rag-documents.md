@@ -32,17 +32,17 @@ The server side APIs are semi-asynchronous: a given route will respond immediate
 ## Routes
 
 {% openapi-operation spec="mindee-api" path="/v2/products/extraction/rag-documents" method="post" %}
-[OpenAPI mindee-api](https://api-v2.mindee.net/openapi.json)
+[OpenAPI Mindee-V2-API](https://api-v2.mindee.net/openapi.json)
 {% endopenapi-operation %}
 
 {% openapi-operation spec="mindee-api" path="/v2/products/extraction/rag-documents/{document_id}" method="get" %}
-[OpenAPI mindee-api](https://api-v2.mindee.net/openapi.json)
+[OpenAPI Mindee-V2-API](https://api-v2.mindee.net/openapi.json)
 {% endopenapi-operation %}
 
 {% openapi-operation spec="mindee-api" path="/v2/products/extraction/rag-documents/{document_id}" method="patch" %}
-[OpenAPI mindee-api](https://api-v2.mindee.net/openapi.json)
+[OpenAPI Mindee-V2-API](https://api-v2.mindee.net/openapi.json)
 {% endopenapi-operation %}
 
 {% openapi-operation spec="mindee-api" path="/v2/products/extraction/rag-documents/{document_id}" method="delete" %}
-[OpenAPI mindee-api](https://api-v2.mindee.net/openapi.json)
+[OpenAPI Mindee-V2-API](https://api-v2.mindee.net/openapi.json)
 {% endopenapi-operation %}
