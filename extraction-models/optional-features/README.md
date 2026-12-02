@@ -9,12 +9,6 @@ icon: lightbulb-gear
 
 Models can have optional processing features activated depending on your requirements.
 
-{% hint style="info" %}
-Not all features are available on all plans.
-
-Check the [#feature-comparison](../../account-management/plans.md#feature-comparison "mention") section for more information.
-{% endhint %}
-
 There are two ways of enabling and disabling features: on the Platform, or via API calls.
 
 ### Set Default Activation on the Platform

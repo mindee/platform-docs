@@ -11,7 +11,7 @@ icon: layer-group
 
 When using an Extraction Model, sometimes the result accuracy is not satisfying on a given document or a particular template.
 
-If you have already followed the [data-schema-best-practices.md](../data-schema-best-practices.md "mention"), and results are still not satisfactory, all hope is not lost.
+Use this feature if you have already [optimized your Data Schema](../data-schema-best-practices.md) and some results are still not satisfactory.
 
 You can reliably improve the performance of the model for the next inferences made by using the RAG feature.
 

@@ -1,7 +1,7 @@
 ---
 description: >-
-  Enable automated workflows by enhancing model accuracy and measuring field
-  confidence.
+  Boost the precision and accuracy of all extractions. Add a confidence score to
+  each extracted field.
 icon: bolt-auto
 ---
 
@@ -9,7 +9,7 @@ icon: bolt-auto
 
 ## Overview
 
-The **Automation** feature in Mindee's platform represents a major step forward in enhancing both the **accuracy** and **reliability** of document data extraction. Designed to support robust and scalable automation workflows, this feature is built on two core capabilities:
+Enhance both the accuracy and reliability of document data extraction. Designed to support robust and scalable automation workflows, this feature is built on two core capabilities:
 
 1. **Enhanced accuracy** using model ensemble algorithms
 2. **Confidence scoring** for all types of extracted fields
@@ -27,7 +27,7 @@ By combining multiple models and analyzing their agreement, Automation ensures t
 
 By leveraging **confidence score thresholds**, you can selectively **automate decisions** in your processing pipeline, triggering downstream actions only when extractions meet a predefined reliability level.
 
-For example, fields marked with a `High` or `Certain` confidence score can be automatically approved and pushed to your ERP or CRM system, while extractions with `Low` or `Medium` confidence can be routed for human review or fallback logic. This selective gating mechanism allows teams to implement **fully automated flows** for clean, predictable documents, while still handling edge cases gracefully.
+For example, fields marked with a `High` or `Certain` confidence score can be automatically approved and pushed to your ERP or CRM system, while extractions with `Low` or `Medium` confidence can be routed for human review or fallback logic. This selective gating mechanism allows teams to implement fully automated flows for clean, predictable documents, while still handling edge cases gracefully.
 
 #### **Use cases examples**:
 
@@ -37,7 +37,7 @@ For example, fields marked with a `High` or `Certain` confidence score can be au
 
 ### Efficient human validation
 
-To make confidence levels easily understood by end-users, each confidence score returned by Automation can be associated with a **color-coded indicator**.\
+To make confidence levels easily understood by end-users, each confidence score returned by Automation can be associated with a color-coded indicator.\
 This visual feedback is especially useful in UI-driven workflows, where operators need to scan, validate, or correct extractions quickly.
 
 The default color scheme is as follows:
@@ -49,7 +49,7 @@ The default color scheme is as follows:
 | 🟧 Medium        | `Medium`  | Orange     | Optional review        | Some confidence, but context or format may impact correctness.           |
 | 🟥 Low           | `Low`     | Red        | Manual review required | Extraction is uncertain or likely incorrect. Model disagreement is high. |
 
-This color-coding system allows product teams to **highlight uncertainty directly in the user interface**, enabling faster decisions, reducing cognitive load, and streamlining exception handling.
+This color-coding system allows product teams to highlight uncertainty directly in the user interface, enabling faster decisions, reducing cognitive load, and streamlining exception handling.
 
 ## Activate Confidence Scores
 
@@ -77,7 +77,7 @@ Take a look at the [#confidence](../sdk-integration/extraction-result.md#confide
 
 ## Towards 100% Automation
 
-By combining confidence-based automation with Mindee’s **RAG-powered continuous learning loop**, you can drive your workflows toward **near 100% automation**.
+By combining confidence-based automation with Mindee’s RAG-powered continuous learning loop, you can drive your workflows toward near 100% automation.
 
 Low-confidence extractions are not only flagged for human validation, but also used as feedback signals to refine models dynamically, through retrieval-augmented generation and targeted retraining.
 
