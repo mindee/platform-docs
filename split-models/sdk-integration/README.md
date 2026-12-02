@@ -5,7 +5,7 @@ icon: code
 
 # SDK Integration
 
-Use the SDKs to send multi-page files to a Split model and process the results.
+Use the SDKs to send multipage files to a Split model and process the results.
 
 This section helps you choose the right starting point and move through the full integration flow.
 
@@ -59,7 +59,7 @@ Have these ready:
 
 * your API key
 * your Split Model's unique ID
-* a multi-page sample file for testing
+* a multipage sample file for testing
 * a language choice for the SDK
 
 ### What is specific to Split models

@@ -2,7 +2,7 @@
 title: webhook-technical-limitations
 ---
 
-Webhook URLs must adhere to the the following rules:
+Webhook URLs must adhere to the following rules:
 
 * Secured using TLS (HTTPS).
 * Publicly available using only the URL, no authentication _headers_.

@@ -5,7 +5,7 @@ icon: link-horizontal
 
 # Extraction Model Chaining
 
-Use Split ranges to automatically extract document data, allowing for several different extractions on a multi-page file.
+Use Split ranges to automatically extract document data, allowing for several different extractions on a multipage file.
 
 ## Extraction Set Up
 
@@ -35,7 +35,7 @@ If a detected class has no linked Extraction Model, no extraction runs for that 
 
 This allows selectively extracting some sections of the file while ignoring others.
 
-Let's say you receive large multi-page PDFs from your users, where each PDF is a bundle of different scanned documents: plane tickets, travel receipts, driver license, and passport.
+Let's say you receive large multipage PDFs from your users, where each PDF is a bundle of different scanned documents: plane tickets, travel receipts, driver license, and passport.
 
 You need only the passports.
 
@@ -49,9 +49,9 @@ All split ranges will get classified, but only those linked to an Extraction Mod
 
 #### Sample Use Case: KYC
 
-As a sample use case, let's say you have a KYC workflow, and your users upload their files. Crucially, some users upload all their documents in a single multi-page PDF, while others send them in separate files.
+As a sample use case, let's say you have a KYC workflow, and your users upload their files. Crucially, some users upload all their documents in a single multipage PDF, while others send them in separate files.
 
-As a result, you receive basically anything and everything mixed together in the pipeline. Some users upload single files with documents such as : driver licenses, passports, student IDs, employee badges, social security cards, etc. And on top of that, some users send multiple people's identity in single multi-page PDF files.&#x20;
+As a result, you receive basically anything and everything mixed together in the pipeline. Some users upload single files with documents such as : driver licenses, passports, student IDs, employee badges, social security cards, etc. And on top of that, some users send multiple people's identity in single multipage PDF files.&#x20;
 
 As a first example, assume you only process passports. In your Split configuration, add a `passport` class and an `other`  class, then chain a [Passport extraction model](/broken/pages/ANb1Rg3H6nIm5QSZoUB3) on the `passport` class. Do not chain any models on the `other` class.
 

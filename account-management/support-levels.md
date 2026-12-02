@@ -18,7 +18,7 @@ Support level by [Plan](plans.md).
 
 ### Community Support
 
-All plans include access to our community forum at [feedback.mindee.com](https://feedback.mindee.com/).\
+All plans include access to our [community forum](https://feedback.mindee.com/).\
 This is the best place to ask questions, exchange ideas with other users, and access responses from the Mindee team.
 
 ### Chat Support

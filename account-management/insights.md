@@ -15,7 +15,7 @@ Notably, you can keep track of your credit usage.
 
 ## Access the Insights Page
 
-1. Go to [app.mindee.com](https://app.mindee.com/)
+1. Go to the [Mindee Platform](https://app.mindee.com/)
 2. On the left-hand menu, click on **Insights**
 
 Or simply click here: <a href="https://app.mindee.com/insights" class="button primary">Go to Insights page</a>

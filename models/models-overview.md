@@ -44,7 +44,7 @@ A **Utility Model** in the Mindee platform is designed to perform document analy
 
 More information is available for each model type:
 
-* [Split Models](../split-models/split.md) ⇒ identify several document types in a multi-page file
+* [Split Models](../split-models/split.md) ⇒ identify several document types in a multipage file
 * [Crop Models](../crop-models/crop.md) ⇒ identify several document types on a single page or image
 * [Classification Models](../classification-models/classification.md) ⇒ identify a single document type in a file
 * [Raw Text Models](../raw-text-ocr-models/ocr.md) ⇒ structured text extraction

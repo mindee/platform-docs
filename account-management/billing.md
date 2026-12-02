@@ -17,7 +17,7 @@ From the Billing page, you can:
 
 ## Access the Billing Page
 
-1. Go to [app.mindee.com](https://app.mindee.com/)
+1. Go to the [Mindee Platform](https://app.mindee.com/)
 2. On the left-hand menu, click on "<i class="fa-gear">:gear:</i> Settings"
 3. Select the "Billing" tab
 
