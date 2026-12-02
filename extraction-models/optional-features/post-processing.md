@@ -103,7 +103,9 @@ For security reasons, the code is executed in a restricted environment with no n
 
 <details>
 
-<summary><strong>Is my data or configuration available to other users?</strong></summary>
+<summary><strong>How is my data protected?</strong></summary>
+
+The code is run in a dedicated sandbox which is destroyed after the task completes.
 
 Only users belonging to your organization may access the postprocessing configuration and data.
 
