@@ -11,7 +11,7 @@ icon: paper-plane
 
 ## Requirements
 
-You'll need to have your Mindee client configured correctly as described in the [configure-the-client.md](configure-the-client.md "mention") section.
+You'll need to have your [Mindee Client](configure-the-client.md) configured correctly.
 
 You can send either a local file or an URL to Mindee servers for processing.
 
@@ -19,16 +19,15 @@ There's no difference between sending a file or an URL, both are considered vali
 
 ### Using a Local File
 
-You'll need a Local Input Source as described in the [load-and-adjust-a-file.md](load-and-adjust-a-file.md "mention") section.
+You'll need an instance of a [Local Input Source](load-and-adjust-a-file.md#load-a-source-file), all the available sources are supported.
 
-A local file can be manipulated and adjusted before sending, as described in the [#adjust-the-source-file](load-and-adjust-a-file.md#adjust-the-source-file "mention") section.
+A local file can be [manipulated and adjusted](load-and-adjust-a-file.md#adjust-the-source-file) before sending.
 
 ### Using an URL
 
-You'll need a URL Input Source as described in the [load-an-url.md](load-an-url.md "mention") section.
+You'll need a [URL Input Source](load-an-url.md).
 
-The contents of a URL **cannot** be manipulated locally.\
-You'll need to download it to the local machine if you wish to adjust the file in any way before sending.
+The contents of a URL **cannot** be manipulated locally. You'll need to download it to the local machine if you wish to adjust the file in any way before sending.
 
 ## Send with Polling
 
@@ -188,8 +187,6 @@ Remember to use the appropriate Product/Model class, examples use the Extraction
 
 {% tabs %}
 {% tab title="Python" %}
-The `mindee_client`, created in [configure-the-client.md](configure-the-client.md "mention").
-
 Use the `enqueue_and_get_result` method.&#x20;
 
 ```python
@@ -209,8 +206,6 @@ print(response.inference)
 {% endtab %}
 
 {% tab title="Node.js" %}
-The `mindeeClient`, created in [configure-the-client.md](configure-the-client.md "mention").
-
 Use the `enqueueAndGetResult` method.
 
 ```typescript
@@ -233,8 +228,6 @@ response.then((resp) => {
 {% endtab %}
 
 {% tab title="PHP" %}
-The `$mindeeClient` , created in [configure-the-client.md](configure-the-client.md "mention").
-
 Use the `enqueueAndGetResult` method.
 
 ```php
@@ -254,8 +247,6 @@ echo strval($response->inference);
 {% endtab %}
 
 {% tab title="Ruby" %}
-The `mindee_client`, created in [configure-the-client.md](configure-the-client.md "mention").
-
 Use the `enqueue_and_get_result` method.
 
 ```ruby
@@ -275,8 +266,6 @@ puts response.inference
 {% endtab %}
 
 {% tab title="Java" %}
-The `mindeeClient`, created in [configure-the-client.md](configure-the-client.md "mention").
-
 Use the `enqueueAndGetResult` method.
 
 ```java
@@ -296,8 +285,6 @@ System.out.println(response.getInference().toString());
 {% endtab %}
 
 {% tab title=".NET" %}
-The `mindeeClient`, created in [configure-the-client.md](configure-the-client.md "mention").
-
 Use the `EnqueueAndGetResultAsync` method.
 
 ```csharp
@@ -323,9 +310,7 @@ Send a document using [webhooks](../webhooks.md), this is recommended for produc
 
 ### Webhook Configuration
 
-The client library will POST the request to your Web server, as configured by your webhook endpoint.
-
-For more information on webhooks, take a look at the [webhooks.md](../webhooks.md "mention") page.
+The client library will POST the request to your Web server, as configured by [your webhook endpoint](../webhooks.md).
 
 When using a webhook, you'll need to set the model ID and the webhook ID(s) to use.
 
@@ -425,8 +410,6 @@ You can specify any number of webhook endpoint IDs, each will be sent the payloa
 
 {% tabs %}
 {% tab title="Python" %}
-Using the `mindee_client`, created in [#initialize-the-mindee-client](configure-the-client.md#initialize-the-mindee-client "mention").
-
 Use the `enqueue_inference` method:
 
 ```python
@@ -449,8 +432,6 @@ You'll get the response via polling and webhooks will be sent as well.
 {% endtab %}
 
 {% tab title="Node.js" %}
-Using the `mindeeClient`, created in [#initialize-the-mindee-client](configure-the-client.md#initialize-the-mindee-client "mention").
-
 Use the `enqueue` method:
 
 ```typescript
@@ -475,8 +456,6 @@ You'll get the response via polling and webhooks will be sent as well.
 {% endtab %}
 
 {% tab title="PHP" %}
-Using the `$mindeeClient`, created in [#initialize-the-mindee-client](configure-the-client.md#initialize-the-mindee-client "mention").
-
 Use the `enqueueInference` method:
 
 ```php
@@ -500,8 +479,6 @@ You'll get the response via polling and webhooks will be sent as well.
 {% endtab %}
 
 {% tab title="Ruby" %}
-Using the `mindee_client`, created in [#initialize-the-mindee-client](configure-the-client.md#initialize-the-mindee-client "mention").
-
 Use the `enqueue` method:
 
 ```ruby
@@ -526,8 +503,6 @@ You'll get the response via polling and webhooks will be sent as well.
 {% endtab %}
 
 {% tab title="Java" %}
-Using the `mindeeClient`, created in [#initialize-the-mindee-client](configure-the-client.md#initialize-the-mindee-client "mention").
-
 Use the `enqueueInference` method:
 
 ```java
@@ -550,8 +525,6 @@ You'll get the response via polling and webhooks will be sent as well.
 {% endtab %}
 
 {% tab title=".NET" %}
-Using the `mindeeClient`, created in [#initialize-the-mindee-client](configure-the-client.md#initialize-the-mindee-client "mention").
-
 Use `EnqueueInferenceAsync` method:
 
 ```csharp
@@ -748,9 +721,9 @@ In both case, pay attention to the [file upload limits](../technical-limitations
 
 When you provide a service in which an end-user can upload documents directly on your platform.
 
-Since all Mindee SDKs provide multiple ways of handling files in-memory, you don't need to write anything to disk. You can if you want to, of course!
+Since all Mindee SDKs provide multiple ways of [handling files in-memory](load-and-adjust-a-file.md#load-a-source-file), you don't need to write anything to disk unless required by your system.
 
-Typically, you'll use either raw bytes or a stream object, depending on your language and framework. Send this directly to the Mindee SDK and process as usual (polling or webhook). More information in the section: [#load-a-source-file](load-and-adjust-a-file.md#load-a-source-file "mention")
+Typically, you'll use either raw bytes or a stream object, depending on your language and framework. Send this directly to the Mindee SDK and process as usual (polling or webhook).
 
 With this kind of setup, polling is perhaps less of a performance handicap if you have multiple server processes running and few users.
 
@@ -759,6 +732,6 @@ For example you could have your upload process send the file directly to Mindee,
 
 ### Getting Integration Help
 
-The AI Assistant can provide you with custom code and advice.
+The Mindee Agent can provide you with custom code and advice.
 
 Enterprise users benefit from custom integration assistance, don't hesitate to reach out to our support team.
