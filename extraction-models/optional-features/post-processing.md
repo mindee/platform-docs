@@ -83,7 +83,7 @@ Some common failure reasons and how to correct them:
 * Fields specified in the instructions are not found in the model's [Data Schema](../data-schema.md):\
   Use the field [Name](../data-schema.md#fields-overview) (not Title) in quotes, i.e. `'total_amount'`.
 * The system could not understand the instructions:\
-  Try to ask the Mindee Agent for guidance.
+  Ask the Mindee Agent for guidance.
 * An invalid operation is requested:\
   For security and stability reasons, certain operations are not allowed. Open a [feature request](https://feedback.mindee.com/?b=682f69c9e2404756e7e68d1c) to tell us about your requirement.
 
@@ -94,5 +94,13 @@ Some common failure reasons and how to correct them:
 <summary><strong>Can I use data from the Internet?</strong></summary>
 
 For security reasons, the code is executed in a restricted environment with no network access.
+
+</details>
+
+<details>
+
+<summary><strong>Is my data or configuration available to other users?</strong></summary>
+
+Only users belonging to your organization may access the postprocessing configuration and data.
 
 </details>
