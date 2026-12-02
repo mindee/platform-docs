@@ -2,8 +2,6 @@
 description: >-
   Define tasks in natural language and run them automatically after extracting
   data.
-hidden: true
-noIndex: true
 icon: brain-circuit
 ---
 
@@ -13,14 +11,14 @@ icon: brain-circuit
 
 Agentic Postprocessing enables you to create additional fields in your response. The value of these fields is computed based on instructions you provide.
 
-Using these instructions, we generate computer code that will run after the extraction step is completed. Since the code is generated only once, the output stays deterministic across all runs.
+Using these instructions, we generate computer code that runs after the extraction step is completed. Since the code is generated only once, the output stays deterministic across all runs.
 
 Non-exhaustive list of building blocks available:
 
 * compare fields to each other
-* perform mathematical operations
+* calculate values (add, subtract, multiply, divide, ...)
 * manipulate text (join, split, find, change case, ...)
-* use logic conditions (if, unless, when, ...)
+* apply conditional logic (if/else, and, or, unless, ...)
 * compare fields to the current date
 
 Any field from the model's [Data Schema](../data-schema.md) can be used.
