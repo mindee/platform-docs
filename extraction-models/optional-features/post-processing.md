@@ -40,7 +40,7 @@ Some examples include:
 
 ## Add Postprocessing
 
-Access the section by clicking on the "Agentic Postproceesing" link in your model's main page.
+Access the section by clicking on the "Agentic Postprocessing" link in your model's main page.
 
 From there, click on the "Add postprocessing" button.
 
@@ -70,7 +70,7 @@ The "Decision diagram" also describes the postprocessing, using a standard flow 
 
 Check that the type, "Explanation" text, and "Decision diagram" are correct. These are generated from your instructions and cannot be modified directly.
 
-If you have some documents in your [Live Test](../../models/live-test.md) history, you can use them to test that the prostprocessing is working as expected. Select a file from the dropdown list and click on the "Run preview" button. The "Postprocessing" tab is shown by default, it will include the result even if the postprocessing is not yet active.
+If you have some documents in your [Live Test](../../models/live-test.md) history, you can use them to test that the postprocessing is working as expected. Select a file from the dropdown list and click on the "Run preview" button. The "Postprocessing" tab is shown by default, it will include the result even if the postprocessing is not yet active.
 
 If you need to make changes, update the instructions and click on the "Regenerate" button. You can repeat this process any number of times.
 

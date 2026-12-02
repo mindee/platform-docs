@@ -18,7 +18,7 @@ You can use the [Mindee Zapier App](https://zapier.com/apps/mindee-ocr) as an ac
 
 ### Setup App
 
-When adding a step, search for "_mindee_" and select **Mindee OCR**:
+When adding a step, search for "_Mindee_" and select **Mindee OCR**:
 
 <figure><img src="../../.gitbook/assets/zapier_search-mindee.png" alt="Zapier choose Mindee app" width="516"><figcaption></figcaption></figure>
 

@@ -22,7 +22,7 @@ In the Make documentation, take a look at the section: [Working with files](http
 
 You can use the Mindee app in any make.com scenario.
 
-When adding a module, search for "mindee" and select **Mindee V2** verified:
+When adding a module, search for "Mindee" and select **Mindee V2** verified:
 
 <figure><img src="../../.gitbook/assets/make_select-app.png" alt="add Mindee V2 to make.com" width="563"><figcaption></figcaption></figure>
 
@@ -43,11 +43,11 @@ In the Create a connection dialog box, fill in the following information:
 
 Finish by clicking "Save".
 
-<figure><img src="../../.gitbook/assets/make_enter-connection-info.png" alt="mindee v2 connection info in make.com" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/make_enter-connection-info.png" alt="Mindee v2 connection info in make.com" width="563"><figcaption></figcaption></figure>
 
 Now you can specify which model to use. For this click on "Search Model":
 
-<figure><img src="../../.gitbook/assets/make-search-model-button.png" alt="opening the search model for mindee v2 in make.com" width="563"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/make-search-model-button.png" alt="opening the search model for Mindee v2 in make.com" width="563"><figcaption></figcaption></figure>
 
 In the dialog window, you'll be able to enter a search string.
 

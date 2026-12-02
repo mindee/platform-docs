@@ -36,7 +36,7 @@ Once the file is imported the nodes and steps will show up.
 
 Open the "Mindee V2 Post" node by double-clicking it, and create a Header Auth Credential:
 
-<figure><img src="../../.gitbook/assets/n8n_create-auth-credentials.png" alt="adding mindee authentication in n8n"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/n8n_create-auth-credentials.png" alt="adding Mindee authentication in n8n"><figcaption></figcaption></figure>
 
 When creating your Credential, first choose one of your [api-keys.md](../../integrations/api-keys.md "mention").
 
@@ -50,7 +50,7 @@ Then, set the following values in the Credential dialog box:
 
 It should look something like this when done:
 
-<figure><img src="../../.gitbook/assets/n8n_auth-params.png" alt="configuring mindee authentication in n8n"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/n8n_auth-params.png" alt="configuring Mindee authentication in n8n"><figcaption></figcaption></figure>
 
 Next, make sure the following n8n nodes are all using the Credential just created:
 
@@ -71,13 +71,13 @@ Set the value of the "model\_id" parameter to your model's ID.
 
 It should look something like this:
 
-<figure><img src="../../.gitbook/assets/n8n_model-id-param.png" alt="mindee model configuration in n8n"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/n8n_model-id-param.png" alt="Mindee model configuration in n8n"><figcaption></figcaption></figure>
 
 The workflow is now configured to use the specified model.
 
 ### Test the n8n Workflow
 
-We've included a "HTTP Request" node that will download a sample invoice file from our Github repository.
+We've included a "HTTP Request" node that will download a sample invoice file from our GitHub repository.
 
 In n8n, simply click the "Execute workflow" button and follow along as the various nodes/steps are executed.
 
