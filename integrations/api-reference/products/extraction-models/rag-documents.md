@@ -31,18 +31,18 @@ The server side APIs are semi-asynchronous: a given route will respond immediate
 
 ## Routes
 
-{% openapi-operation spec="mindee-api" path="/v2/products/extraction/rag-documents" method="post" %}
+{% openapi-operation spec="Mindee-V2-API" path="/v2/products/extraction/rag-documents" method="post" %}
 [OpenAPI Mindee-V2-API](https://api-v2.mindee.net/openapi.json)
 {% endopenapi-operation %}
 
-{% openapi-operation spec="mindee-api" path="/v2/products/extraction/rag-documents/{document_id}" method="get" %}
+{% openapi-operation spec="Mindee-V2-API" path="/v2/products/extraction/rag-documents/{document_id}" method="get" %}
 [OpenAPI Mindee-V2-API](https://api-v2.mindee.net/openapi.json)
 {% endopenapi-operation %}
 
-{% openapi-operation spec="mindee-api" path="/v2/products/extraction/rag-documents/{document_id}" method="patch" %}
+{% openapi-operation spec="Mindee-V2-API" path="/v2/products/extraction/rag-documents/{document_id}" method="patch" %}
 [OpenAPI Mindee-V2-API](https://api-v2.mindee.net/openapi.json)
 {% endopenapi-operation %}
 
-{% openapi-operation spec="mindee-api" path="/v2/products/extraction/rag-documents/{document_id}" method="delete" %}
+{% openapi-operation spec="Mindee-V2-API" path="/v2/products/extraction/rag-documents/{document_id}" method="delete" %}
 [OpenAPI Mindee-V2-API](https://api-v2.mindee.net/openapi.json)
 {% endopenapi-operation %}

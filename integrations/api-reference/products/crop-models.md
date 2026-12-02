@@ -9,18 +9,18 @@ icon: crop-simple
 
 {% include "../../../.gitbook/includes/manual-integration-warning.md" %}
 
-{% openapi-operation spec="mindee-api" path="/v2/products/crop/enqueue" method="post" %}
+{% openapi-operation spec="Mindee-V2-API" path="/v2/products/crop/enqueue" method="post" %}
 [OpenAPI Mindee-V2-API](https://api-v2.mindee.net/openapi.json)
 {% endopenapi-operation %}
 
-{% openapi-operation spec="mindee-api" path="/v2/jobs/{job_id}" method="get" %}
+{% openapi-operation spec="Mindee-V2-API" path="/v2/jobs/{job_id}" method="get" %}
 [OpenAPI Mindee-V2-API](https://api-v2.mindee.net/openapi.json)
 {% endopenapi-operation %}
 
-{% openapi-operation spec="mindee-api" path="/v2/products/crop/results/{inference_id}" method="get" %}
+{% openapi-operation spec="Mindee-V2-API" path="/v2/products/crop/results/{inference_id}" method="get" %}
 [OpenAPI Mindee-V2-API](https://api-v2.mindee.net/openapi.json)
 {% endopenapi-operation %}
 
-{% openapi-webhook spec="mindee-api" name="crop-utility-processed" method="post" %}
+{% openapi-webhook spec="Mindee-V2-API" name="crop-utility-processed" method="post" %}
 [OpenAPI Mindee-V2-API](https://api-v2.mindee.net/openapi.json)
 {% endopenapi-webhook %}
