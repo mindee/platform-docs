@@ -9,7 +9,7 @@ Link a Crop model to one or more [Extraction Models](../extraction-models/extrac
 
 Since Crop models can detect multiple document classes on the same page, several different extractions can be made on a single image file.
 
-Crop models work on multi-page files, with potentially multiple crop items on each page.
+Crop models work on multipage files, with potentially multiple crop items on each page.
 
 Note:  Each crop item is limited to an area on a single page. If you need a single extraction result covering multiple pages, take a look at [Split Models](https://app.gitbook.com/s/u5bStlX8nv4b9z4GXB2S/split-models "mention") instead.
 

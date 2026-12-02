@@ -101,7 +101,7 @@ A result retrieval flow where your application repeatedly checks the processing 
 
 ### Mindee
 
-Pronounced "mind - ee", because we are like a helpful **mind** to you!
+Pronounced `mind - ee`, because we are like a helpful **mind** to you!
 
 Mindee is the leading developer tool that powers document understanding for top players and unicorns like Qonto, Spendesk , or Payfit.
 

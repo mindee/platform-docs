@@ -11,7 +11,7 @@ icon: bolt
 
 {% include "../.gitbook/includes/sign-up-button.md" %}
 
-You can sign up and connect using your Google or Github account.
+You can sign up and connect using your Google or GitHub account.
 
 You can also create an account using good old-fashioned email and password.
 

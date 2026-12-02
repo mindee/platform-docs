@@ -17,7 +17,7 @@ Some common examples:
 
 * Single photo of several receipts
 * Front and back of an ID card, each on the same PDF page
-* Remove the background from all documents in a multi-page PDF
+* Remove the background from all documents in a multipage PDF
 
 ## Create a Crop Model
 

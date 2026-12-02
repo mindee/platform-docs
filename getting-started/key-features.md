@@ -36,7 +36,7 @@ In addition to extraction models, Mindee also provides utility models that can b
 
 These utilities allow for more complex workflows and greater flexibility.
 
-* **Split**: Detect separate documents in a multi-page source file, matching each document to a category.
+* **Split**: Detect separate documents in a multipage source file, matching each document to a category.
 * **Crop**: Detect document boundaries on each page, matching each document to a category.
 * **Classification**: Automatically assign images and scanned documents to the right category.
 * **OCR**: Extract raw text and word boundaries from any document with high precision.
