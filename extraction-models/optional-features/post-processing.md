@@ -15,10 +15,11 @@ Using these instructions, we generate computer code that runs after the extracti
 
 Non-exhaustive list of building blocks available:
 
-* compare fields to each other
 * calculate values (add, subtract, multiply, divide, ...)
 * manipulate text (join, split, find, change case, ...)
 * apply conditional logic (if/else, and, or, unless, ...)
+* compare fields to each other
+* compare fields to static values
 * compare fields to the current date
 
 Any field from the model's [Data Schema](../data-schema.md) can be used.
